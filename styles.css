@@ -1,0 +1,9 @@
+/* Left→Right gradient: soft blue to soft pink */
+body {
+  background: linear-gradient(90deg, #eaf3ff 0%, #ffeaf3 100%) !important;
+  min-height: 100vh;
+}
+
+/* Keep Bootstrap look; only tiny helpers */
+.left-img { width: 100%; height: auto; }
+.wrapper { max-width: 1100px; }\n
